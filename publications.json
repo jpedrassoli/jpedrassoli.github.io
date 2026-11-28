@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26T18:58:33+00:00",
+  "updated": "2026-11-28T17:30:05+00:00",
   "source": "OpenAlex/ORCID 0000-0001-9762-102X",
   "items": [
     {
@@ -155,6 +155,20 @@
     },
     {
       "year": 2025,
+      "title": "Increasing food insecurity vulnerability in urban slums contrasts with regional improvements across the São Paulo Metropolitan Region, Brazil",
+      "authors": [
+        "Joice Genaro Gomes",
+        "Sílvia Helena Galvão de Miranda",
+        "Júlio César Pedrassoli"
+      ],
+      "venue": "Discover Sustainability",
+      "doi": "https://doi.org/10.1007/s43621-025-02296-1",
+      "url": "https://doi.org/10.1007/s43621-025-02296-1",
+      "type": "article",
+      "oa": true
+    },
+    {
+      "year": 2025,
       "title": "Towards a Spatial Measure of SDG 11.1.1: Open Data for Urban Deprivation Mapping",
       "authors": [
         "Sai Ganesh Veeravalli",
@@ -179,20 +193,6 @@
       "doi": "https://doi.org/10.1109/jurse60372.2025.11076033",
       "url": "https://doi.org/10.1109/jurse60372.2025.11076033",
       "type": "conference-paper",
-      "oa": true
-    },
-    {
-      "year": 2025,
-      "title": "Increasing food insecurity vulnerability in urban slums contrasts with regional improvements across the São Paulo Metropolitan Region, Brazil",
-      "authors": [
-        "Joice Genaro Gomes",
-        "Sílvia Helena Galvão de Miranda",
-        "Júlio César Pedrassoli"
-      ],
-      "venue": "Discover Sustainability",
-      "doi": "https://doi.org/10.1007/s43621-025-02296-1",
-      "url": "https://doi.org/10.1007/s43621-025-02296-1",
-      "type": "article",
       "oa": true
     },
     {

@@ -1,5 +1,5 @@
 window.__NEWS = {
-  "updated": "2026-11-26T18:58:33+00:00",
+  "updated": "2026-11-28T17:30:05+00:00",
   "items": [
     {
       "date": "2026-11-04",
@@ -21,12 +21,6 @@ window.__NEWS = {
     },
     {
       "date": "2026-11-04",
-      "title": "Urbanização em favelas dobra na região, enquanto vegetação perde 841 hectares",
-      "source": "Diário do Grande ABC",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeW5CUFYwbDBNOGVOT2lyR3lKTHNBdDdlYnBCblByVDg4RWlFdGtOMVo5dWw5YTlETDJYbnVsRjJReFFoRVNCaEJvMk1UbHJlZUFUTXk5QVdvOUJXRHl2SkVIa2haMHlCem1RU0pxREc3THdoU2YwUnVJRmQ2OWQzbEdLQzdRdjZCakwyN0ZqclB3S3h2ekdrLUdNekdBNmhDV25BeVNPRkJYWVVKZzVmZ3BaTlVWM2tR?oc=5"
-    },
-    {
-      "date": "2026-11-04",
       "title": "Urbanização em favelas quase triplicou e vegetação diminuiu em 40 anos",
       "source": "Agência Brasil",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYUxkWWp3ZU56Yy1lS0tIWFJzRXZNa1RhOXNmeHBzWC1Pam43YkZIZjRlaXFqT01welhYSzdxUEF2NGotNzVSSGVXMFE3OTY5akUtMzdpTEdoYlQxRUhMc3BSbGZqZWg1NHFhQ2RNNkNBeENXT0x1U1lDeUctNV9OdmFwd21Ga3F0TWluTGZRb2dVb0tVYkVWSXFrd1AydllOcVVmd2l1aVdZa3FsM1FFSmNpWlZiQmNmMHUyZ3RXNUFuMkVUdTN0VnpzY0J3QQ?oc=5"
@@ -36,6 +30,12 @@ window.__NEWS = {
       "title": "Área urbanizada em favelas cresceu mais de 150% em 40 anos, aponta MapBiomas",
       "source": "Hoje Diário",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbmtYUzFlWDFPSE5qSTFOTmh2ZUlEZVRwQ0ZWNEhlOGVDcEw4cHV1MExiRTRoV2hqWHkzYlZvSDhqSGowa0lFQXNyR3hjT2p6czRqeWxZU0RtNEZBSFplanZJUWNvaHR2eGM0WmFIRi1kbjUwX0g5QnVNd3hxdFZBcGF1dTNHZnB5MFRlc2dDelF0TUpaWTRYVDZ2ZmxjN1A1V3NwYUFTbnUyR1EyZnc?oc=5"
+    },
+    {
+      "date": "2026-11-04",
+      "title": "Urbanização em favelas dobra na região, enquanto vegetação perde 841 hectares",
+      "source": "Diário do Grande ABC",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeW5CUFYwbDBNOGVOT2lyR3lKTHNBdDdlYnBCblByVDg4RWlFdGtOMVo5dWw5YTlETDJYbnVsRjJReFFoRVNCaEJvMk1UbHJlZUFUTXk5QVdvOUJXRHl2SkVIa2haMHlCem1RU0pxREc3THdoU2YwUnVJRmQ2OWQzbEdLQzdRdjZCakwyN0ZqclB3S3h2ekdrLUdNekdBNmhDV25BeVNPRkJYWVVKZzVmZ3BaTlVWM2tR?oc=5"
     },
     {
       "date": "2026-11-04",
@@ -186,6 +186,12 @@ window.__NEWS = {
       "title": "Estudo mostra como a urbanização comprometeu a proteção ambiental hídrica nas últimas três décadas no Brasil",
       "source": "cenarium",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVEt3WWdFZWItQ0dvLTVVbE5sRERzeXdUX3dZOXBMTjVpYVlBUnlaNzFLb043c1VfNUFPYlRDcXBERXdWTnlXTUs4LWF4aG9qNFlWX1FDS1V6UEQzVHR0emdBUVZXLXlqSDFZdG90cVZFNjhRWUZUS21KeWVkSjc3WVFhUnJZTEhkdG81cHVfS2FxRmNpbV9venFZWTJ1NFZCYWFjbklhWWdGOUd4T3NWSWRRTVdlZmdBemxkRlgtNVlFbkRuV0FtX1QzV29TOFZXdURFY2o0cw?oc=5"
+    },
+    {
+      "date": "2022-08-25",
+      "title": "Ocupação de áreas de preservação dobrou entre 1985 e 2020",
+      "source": "CicloVivo",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYjl4MUdQdEtkNWxZWFltZWhNNFdrTmtILVItQWFpcEh2ZEFhZGd2RmZCY2JpX0ZaR0hULTFIY3JNNG5PRGdGcUdfaFdwUnNEMDdZR3htQ2dOZE9sb1JhbW5yaDlCUjNVbVhOQlBNdFhrbWZvU0J2N3dPYTRyOUdYS2pnUEdJUDAyUlgtbm5kaUdpNTd5V1Z0dVR6bFlyZGctYkFOcnpNNknSAa4BQVVfeXFMTVkwVmJfcnB5MnFyOTB1OXRMd2dOMWhiUGN3WFJlZGoxc21ZWmcwQ0hDRWZQSUNMLWNwZ0hFZUU0emhJenFBLXZYMXZ1bkV3eDFZMjgyVkIxeGtRVW9kRmdYUzE1WDR3cWhaYU9Hd212SGxZVFhGc0xNZzJENWFpZElUR3hwN3B5RG1fRzh6SWgxNF9RYTRjZWRrVXdFOE9oODJrQ18xblVHQkI0WFRB?oc=5"
     },
     {
       "date": "2022-08-25",
