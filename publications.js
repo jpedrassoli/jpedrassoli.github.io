@@ -1,5 +1,5 @@
 window.__PUBS = {
-  "updated": "2026-11-28T17:30:05+00:00",
+  "updated": "2026-11-30T22:29:08+00:00",
   "source": "OpenAlex/ORCID 0000-0001-9762-102X",
   "items": [
     {
@@ -527,6 +527,19 @@ window.__PUBS = {
     },
     {
       "year": 2021,
+      "title": "Survey of Slum Housing Characteristics Using Drones: An Experiment in the Alto das Pombas Community, Salvador de Bahia/Brazil",
+      "authors": [
+        "Joice Genaro Gomes",
+        "Júlio César Pedrassoli"
+      ],
+      "venue": "Quaestiones Geographicae",
+      "doi": "https://doi.org/10.2478/quageo-2021-0031",
+      "url": "https://doi.org/10.2478/quageo-2021-0031",
+      "type": "article",
+      "oa": true
+    },
+    {
+      "year": 2021,
       "title": "City Production Strategies in the Neoliberalization Context - Salvador as Example",
       "authors": [
         "Elisabete Santos",
@@ -537,19 +550,6 @@ window.__PUBS = {
       "venue": "Organizações & Sociedade",
       "doi": "https://doi.org/10.1590/1984-92302021v28n9807en",
       "url": "https://doi.org/10.1590/1984-92302021v28n9807en",
-      "type": "article",
-      "oa": true
-    },
-    {
-      "year": 2021,
-      "title": "Survey of Slum Housing Characteristics Using Drones: An Experiment in the Alto das Pombas Community, Salvador de Bahia/Brazil",
-      "authors": [
-        "Joice Genaro Gomes",
-        "Júlio César Pedrassoli"
-      ],
-      "venue": "Quaestiones Geographicae",
-      "doi": "https://doi.org/10.2478/quageo-2021-0031",
-      "url": "https://doi.org/10.2478/quageo-2021-0031",
       "type": "article",
       "oa": true
     },
