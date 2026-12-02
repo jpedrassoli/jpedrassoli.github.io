@@ -1,12 +1,6 @@
 window.__NEWS = {
-  "updated": "2026-11-30T22:29:08+00:00",
+  "updated": "2026-12-02T06:51:55+00:00",
   "items": [
-    {
-      "date": "2026-11-04",
-      "title": "Favelas de MS: área urbanizada cresce 272% e verde cai 77%",
-      "source": "Campo Grande News",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdlhocFhBTFo2amxWaXoyN3NzWWZBcVI5Vmh3MHlGNnNnaFd3SlFNallTclZ4TzFKbVVxclNUVW14elhydFZxWW4wSmMweDZmWjhiSE5DNkNEZ0loQ2M0SlU0LXQ4UGc3VmZNeGJKUGR6UTJCWU5XREhRaWp5dXRhczU3U0M2bjdKVkM2V2ZDeU5BSmllOG91cDJwUGhlQUpkWV8yX3l6Z3k1TkZZRTVERDI2d1FBdnRIb3BYcGt0NnlkczRzTk800gHHAUFVX3lxTE8yOUVfUzQ3OTEyOEtKcndZR1ZUVE1iUjhNTTRVQTBaZzB0Z1BiVE9KYWhnQl92VnlWMGlFV1hmUFlNQWxZZEN5Tkp0UTlWWDdJbVBjSTNaS0hiaVRvaEJRSWpwVTBVdEc2aVF4SlFELTRLa29adWdUSkNfZU9FcVJuLTI3eTBUTUNXZjQyZzdUZGwtREFQZHlPYjNGQW1ZcFI4eEpaUmFqUFBWUVlnQUMxcHRxcUhTOUZ0NndwUG15OHhRX0N0TWM?oc=5"
-    },
     {
       "date": "2026-11-04",
       "title": "Em 40 anos, urbanização de favelas cresce e vegetação cai 34%",
@@ -15,15 +9,21 @@ window.__NEWS = {
     },
     {
       "date": "2026-11-04",
-      "title": "Urbanização em favelas quase triplicou e vegetação diminuiu em 40 anos",
-      "source": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYUxkWWp3ZU56Yy1lS0tIWFJzRXZNa1RhOXNmeHBzWC1Pam43YkZIZjRlaXFqT01welhYSzdxUEF2NGotNzVSSGVXMFE3OTY5akUtMzdpTEdoYlQxRUhMc3BSbGZqZWg1NHFhQ2RNNkNBeENXT0x1U1lDeUctNV9OdmFwd21Ga3F0TWluTGZRb2dVb0tVYkVWSXFrd1AydllOcVVmd2l1aVdZa3FsM1FFSmNpWlZiQmNmMHUyZ3RXNUFuMkVUdTN0VnpzY0J3QQ?oc=5"
-    },
-    {
-      "date": "2026-11-04",
       "title": "Friburgo é a 3ª cidade do Brasil com maior risco de deslizamentos de encostas",
       "source": "Nova Friburgo em Foco",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0o0Z2FGNUN0V3M0eThDdnZCektMZ2M0eGMwUHEtUy1XMWd6Z0lvLWs1djI1N3M0QjZsbmt0OU93WjEzcVFqeXplYnRRZHRNYnhaMzlMY3l4dDJxNDB2WTJxMEpMa3lsT2dnUEt5Y2oyZmpCZzluYTl6RURqR0x1MnV6UHZVNmRjOFJkRlRnbU1qVnZzUF96MHhrZ0dEcXRkSC05dWhYOWpaemN5UEZIWEJB?oc=5"
+    },
+    {
+      "date": "2026-11-04",
+      "title": "Favelas de MS: área urbanizada cresce 272% e verde cai 77%",
+      "source": "Campo Grande News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdlhocFhBTFo2amxWaXoyN3NzWWZBcVI5Vmh3MHlGNnNnaFd3SlFNallTclZ4TzFKbVVxclNUVW14elhydFZxWW4wSmMweDZmWjhiSE5DNkNEZ0loQ2M0SlU0LXQ4UGc3VmZNeGJKUGR6UTJCWU5XREhRaWp5dXRhczU3U0M2bjdKVkM2V2ZDeU5BSmllOG91cDJwUGhlQUpkWV8yX3l6Z3k1TkZZRTVERDI2d1FBdnRIb3BYcGt0NnlkczRzTk800gHHAUFVX3lxTE8yOUVfUzQ3OTEyOEtKcndZR1ZUVE1iUjhNTTRVQTBaZzB0Z1BiVE9KYWhnQl92VnlWMGlFV1hmUFlNQWxZZEN5Tkp0UTlWWDdJbVBjSTNaS0hiaVRvaEJRSWpwVTBVdEc2aVF4SlFELTRLa29adWdUSkNfZU9FcVJuLTI3eTBUTUNXZjQyZzdUZGwtREFQZHlPYjNGQW1ZcFI4eEpaUmFqUFBWUVlnQUMxcHRxcUhTOUZ0NndwUG15OHhRX0N0TWM?oc=5"
+    },
+    {
+      "date": "2026-11-04",
+      "title": "Urbanização em favelas quase triplicou e vegetação diminuiu em 40 anos",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYUxkWWp3ZU56Yy1lS0tIWFJzRXZNa1RhOXNmeHBzWC1Pam43YkZIZjRlaXFqT01welhYSzdxUEF2NGotNzVSSGVXMFE3OTY5akUtMzdpTEdoYlQxRUhMc3BSbGZqZWg1NHFhQ2RNNkNBeENXT0x1U1lDeUctNV9OdmFwd21Ga3F0TWluTGZRb2dVb0tVYkVWSXFrd1AydllOcVVmd2l1aVdZa3FsM1FFSmNpWlZiQmNmMHUyZ3RXNUFuMkVUdTN0VnpzY0J3QQ?oc=5"
     },
     {
       "date": "2026-11-04",
@@ -189,15 +189,15 @@ window.__NEWS = {
     },
     {
       "date": "2022-08-25",
-      "title": "Ocupação de áreas de preservação dobrou entre 1985 e 2020",
-      "source": "CicloVivo",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYjl4MUdQdEtkNWxZWFltZWhNNFdrTmtILVItQWFpcEh2ZEFhZGd2RmZCY2JpX0ZaR0hULTFIY3JNNG5PRGdGcUdfaFdwUnNEMDdZR3htQ2dOZE9sb1JhbW5yaDlCUjNVbVhOQlBNdFhrbWZvU0J2N3dPYTRyOUdYS2pnUEdJUDAyUlgtbm5kaUdpNTd5V1Z0dVR6bFlyZGctYkFOcnpNNknSAa4BQVVfeXFMTVkwVmJfcnB5MnFyOTB1OXRMd2dOMWhiUGN3WFJlZGoxc21ZWmcwQ0hDRWZQSUNMLWNwZ0hFZUU0emhJenFBLXZYMXZ1bkV3eDFZMjgyVkIxeGtRVW9kRmdYUzE1WDR3cWhaYU9Hd212SGxZVFhGc0xNZzJENWFpZElUR3hwN3B5RG1fRzh6SWgxNF9RYTRjZWRrVXdFOE9oODJrQ18xblVHQkI0WFRB?oc=5"
-    },
-    {
-      "date": "2022-08-25",
       "title": "Levantamento mostram um aumento na ocupação das margens de rios no Brasil",
       "source": "SBT News",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaWxaVmdGZzNQWVNpc0lmcVE1amVKa0NBWG1adDQ4YnBKTl80RlZlWDZhN3lOd3htSlRscF9ranlKVlhGWFpWVmNVSmtaczBQNy1vQ0d0TGtJS3QyblhEVGV5enB3Q3NEZm5KOFN6XzFvLS1xM0VRNDhqWTBXRkc1dmtzYlpCNVBPem5BTEhxaG9LTVE2SVljMU9HbFdGSTN5TS1vNjY3eURiT0ZzS2VNU1N2THM4ZDJLSVpiOGpPRQ?oc=5"
+    },
+    {
+      "date": "2022-08-25",
+      "title": "Ocupação de áreas de preservação dobrou entre 1985 e 2020",
+      "source": "CicloVivo",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYjl4MUdQdEtkNWxZWFltZWhNNFdrTmtILVItQWFpcEh2ZEFhZGd2RmZCY2JpX0ZaR0hULTFIY3JNNG5PRGdGcUdfaFdwUnNEMDdZR3htQ2dOZE9sb1JhbW5yaDlCUjNVbVhOQlBNdFhrbWZvU0J2N3dPYTRyOUdYS2pnUEdJUDAyUlgtbm5kaUdpNTd5V1Z0dVR6bFlyZGctYkFOcnpNNknSAa4BQVVfeXFMTVkwVmJfcnB5MnFyOTB1OXRMd2dOMWhiUGN3WFJlZGoxc21ZWmcwQ0hDRWZQSUNMLWNwZ0hFZUU0emhJenFBLXZYMXZ1bkV3eDFZMjgyVkIxeGtRVW9kRmdYUzE1WDR3cWhaYU9Hd212SGxZVFhGc0xNZzJENWFpZElUR3hwN3B5RG1fRzh6SWgxNF9RYTRjZWRrVXdFOE9oODJrQ18xblVHQkI0WFRB?oc=5"
     },
     {
       "date": "2022-02-23",
