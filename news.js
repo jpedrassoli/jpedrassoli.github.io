@@ -1,5 +1,5 @@
 window.__NEWS = {
-  "updated": "2026-12-02T06:51:55+00:00",
+  "updated": "2026-12-03T11:29:03+00:00",
   "items": [
     {
       "date": "2026-11-04",
@@ -21,15 +21,21 @@ window.__NEWS = {
     },
     {
       "date": "2026-11-04",
-      "title": "Urbanização em favelas quase triplicou e vegetação diminuiu em 40 anos",
-      "source": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYUxkWWp3ZU56Yy1lS0tIWFJzRXZNa1RhOXNmeHBzWC1Pam43YkZIZjRlaXFqT01welhYSzdxUEF2NGotNzVSSGVXMFE3OTY5akUtMzdpTEdoYlQxRUhMc3BSbGZqZWg1NHFhQ2RNNkNBeENXT0x1U1lDeUctNV9OdmFwd21Ga3F0TWluTGZRb2dVb0tVYkVWSXFrd1AydllOcVVmd2l1aVdZa3FsM1FFSmNpWlZiQmNmMHUyZ3RXNUFuMkVUdTN0VnpzY0J3QQ?oc=5"
+      "title": "Urbanização em favelas quase triplicou e vegetação diminuiu em 40 anos, aponta MapBiomas",
+      "source": "18 Horas | Rádio Mix Manaus",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdi1HRmJ2eFdTTU1QblkxaWNyTVQ5a0g2enRVdFZRZUdZMl9OWmNubFBlWldnREFpdWlQTkdERHBGOVpnQ1RuSjNjN3hNbFU2QUVqX3V3NEZuRlhpT0NrRjE0cHhES2d1QURsQngxOGVGUFZENXJWV0RnUFRTb3ExaHljZktiSkxBeF94c0JSQjJSQjJ4RU92MzQ0c3JfUkx1WS1rZmVLdVNCV0RsMXZ2OU9Oc2pBSjhPTUE?oc=5"
     },
     {
       "date": "2026-11-04",
       "title": "Área urbanizada em favelas cresceu mais de 150% em 40 anos, aponta MapBiomas",
       "source": "Hoje Diário",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbmtYUzFlWDFPSE5qSTFOTmh2ZUlEZVRwQ0ZWNEhlOGVDcEw4cHV1MExiRTRoV2hqWHkzYlZvSDhqSGowa0lFQXNyR3hjT2p6czRqeWxZU0RtNEZBSFplanZJUWNvaHR2eGM0WmFIRi1kbjUwX0g5QnVNd3hxdFZBcGF1dTNHZnB5MFRlc2dDelF0TUpaWTRYVDZ2ZmxjN1A1V3NwYUFTbnUyR1EyZnc?oc=5"
+    },
+    {
+      "date": "2026-11-04",
+      "title": "Urbanização em favelas quase triplicou e vegetação diminuiu em 40 anos",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYUxkWWp3ZU56Yy1lS0tIWFJzRXZNa1RhOXNmeHBzWC1Pam43YkZIZjRlaXFqT01welhYSzdxUEF2NGotNzVSSGVXMFE3OTY5akUtMzdpTEdoYlQxRUhMc3BSbGZqZWg1NHFhQ2RNNkNBeENXT0x1U1lDeUctNV9OdmFwd21Ga3F0TWluTGZRb2dVb0tVYkVWSXFrd1AydllOcVVmd2l1aVdZa3FsM1FFSmNpWlZiQmNmMHUyZ3RXNUFuMkVUdTN0VnpzY0J3QQ?oc=5"
     },
     {
       "date": "2026-11-04",
