@@ -1,5 +1,5 @@
 window.__NEWS = {
-  "updated": "2026-12-04T17:55:06+00:00",
+  "updated": "2026-12-05T17:55:51+00:00",
   "items": [
     {
       "date": "2026-11-04",
@@ -9,9 +9,9 @@ window.__NEWS = {
     },
     {
       "date": "2026-11-04",
-      "title": "Urbanização em favelas quase triplicou e vegetação diminuiu em 40 anos, aponta MapBiomas",
-      "source": "18 Horas | Rádio Mix Manaus",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdi1HRmJ2eFdTTU1QblkxaWNyTVQ5a0g2enRVdFZRZUdZMl9OWmNubFBlWldnREFpdWlQTkdERHBGOVpnQ1RuSjNjN3hNbFU2QUVqX3V3NEZuRlhpT0NrRjE0cHhES2d1QURsQngxOGVGUFZENXJWV0RnUFRTb3ExaHljZktiSkxBeF94c0JSQjJSQjJ4RU92MzQ0c3JfUkx1WS1rZmVLdVNCV0RsMXZ2OU9Oc2pBSjhPTUE?oc=5"
+      "title": "Friburgo é a 3ª cidade do Brasil com maior risco de deslizamentos de encostas",
+      "source": "Nova Friburgo em Foco",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0o0Z2FGNUN0V3M0eThDdnZCektMZ2M0eGMwUHEtUy1XMWd6Z0lvLWs1djI1N3M0QjZsbmt0OU93WjEzcVFqeXplYnRRZHRNYnhaMzlMY3l4dDJxNDB2WTJxMEpMa3lsT2dnUEt5Y2oyZmpCZzluYTl6RURqR0x1MnV6UHZVNmRjOFJkRlRnbU1qVnZzUF96MHhrZ0dEcXRkSC05dWhYOWpaemN5UEZIWEJB?oc=5"
     },
     {
       "date": "2026-11-04",
@@ -21,9 +21,9 @@ window.__NEWS = {
     },
     {
       "date": "2026-11-04",
-      "title": "Friburgo é a 3ª cidade do Brasil com maior risco de deslizamentos de encostas",
-      "source": "Nova Friburgo em Foco",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0o0Z2FGNUN0V3M0eThDdnZCektMZ2M0eGMwUHEtUy1XMWd6Z0lvLWs1djI1N3M0QjZsbmt0OU93WjEzcVFqeXplYnRRZHRNYnhaMzlMY3l4dDJxNDB2WTJxMEpMa3lsT2dnUEt5Y2oyZmpCZzluYTl6RURqR0x1MnV6UHZVNmRjOFJkRlRnbU1qVnZzUF96MHhrZ0dEcXRkSC05dWhYOWpaemN5UEZIWEJB?oc=5"
+      "title": "Urbanização em favelas quase triplicou e vegetação diminuiu em 40 anos",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYUxkWWp3ZU56Yy1lS0tIWFJzRXZNa1RhOXNmeHBzWC1Pam43YkZIZjRlaXFqT01welhYSzdxUEF2NGotNzVSSGVXMFE3OTY5akUtMzdpTEdoYlQxRUhMc3BSbGZqZWg1NHFhQ2RNNkNBeENXT0x1U1lDeUctNV9OdmFwd21Ga3F0TWluTGZRb2dVb0tVYkVWSXFrd1AydllOcVVmd2l1aVdZa3FsM1FFSmNpWlZiQmNmMHUyZ3RXNUFuMkVUdTN0VnpzY0J3QQ?oc=5"
     },
     {
       "date": "2026-11-04",
@@ -33,9 +33,9 @@ window.__NEWS = {
     },
     {
       "date": "2026-11-04",
-      "title": "Urbanização em favelas quase triplicou e vegetação diminuiu em 40 anos",
-      "source": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYUxkWWp3ZU56Yy1lS0tIWFJzRXZNa1RhOXNmeHBzWC1Pam43YkZIZjRlaXFqT01welhYSzdxUEF2NGotNzVSSGVXMFE3OTY5akUtMzdpTEdoYlQxRUhMc3BSbGZqZWg1NHFhQ2RNNkNBeENXT0x1U1lDeUctNV9OdmFwd21Ga3F0TWluTGZRb2dVb0tVYkVWSXFrd1AydllOcVVmd2l1aVdZa3FsM1FFSmNpWlZiQmNmMHUyZ3RXNUFuMkVUdTN0VnpzY0J3QQ?oc=5"
+      "title": "Urbanização em favelas quase triplicou e vegetação diminuiu em 40 anos, aponta MapBiomas",
+      "source": "18 Horas | Rádio Mix Manaus",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdi1HRmJ2eFdTTU1QblkxaWNyTVQ5a0g2enRVdFZRZUdZMl9OWmNubFBlWldnREFpdWlQTkdERHBGOVpnQ1RuSjNjN3hNbFU2QUVqX3V3NEZuRlhpT0NrRjE0cHhES2d1QURsQngxOGVGUFZENXJWV0RnUFRTb3ExaHljZktiSkxBeF94c0JSQjJSQjJ4RU92MzQ0c3JfUkx1WS1rZmVLdVNCV0RsMXZ2OU9Oc2pBSjhPTUE?oc=5"
     },
     {
       "date": "2026-11-04",
@@ -75,15 +75,15 @@ window.__NEWS = {
     },
     {
       "date": "2026-03-05",
-      "title": "Juiz de Fora lidera em MG e ocupa 3º lugar no país de casas em áreas de encosta",
-      "source": "Rádio Itatiaia",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeDFsWGZwdjhVWUJCMm5aa0dsNnhCbnZRMmVvRE5vcnRzekJoTU9ZX1R6TElWQ181QTJNX3RhQUFDZmZvdU9kVnlIazFJdDkyOWRURXV6dnIzcjFXYWtnS2J0dFVrbkNOdUF2QU9yaElrTEFxdF9uTUFGWi1ycDlWTG9Lc19NakVmWjItS3k3TzJ5RzFWbUdnYlhXckt6bTVwdUUwbXRzN2M2aUpqX0Ftem8tWFJLWVU?oc=5"
-    },
-    {
-      "date": "2026-03-05",
       "title": "Brazil: Area Occupied By Favelas Almost Tripled In 40 Years",
       "source": "Eurasia Review",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQazUwakxlUEVyVTdNeXZpaDFKT2NQZ3V0UnJ4UUluSFEwbS0wVFhKVVNNdXNCN094c01RTjlZRDhaQmNaWEhVWXdmZlE5SzFMalhMbm90RHlneE10YVZsX3BiOFJVaHNYT3VPc19naW9tc0JjRUF2T1FqVFM4N2ZDQzR3dzZHNWNyNVpxak83RDV4S0xGbFVSVC1Qb01ZMUU?oc=5"
+    },
+    {
+      "date": "2026-03-05",
+      "title": "Juiz de Fora lidera em MG e ocupa 3º lugar no país de casas em áreas de encosta",
+      "source": "Rádio Itatiaia",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeDFsWGZwdjhVWUJCMm5aa0dsNnhCbnZRMmVvRE5vcnRzekJoTU9ZX1R6TElWQ181QTJNX3RhQUFDZmZvdU9kVnlIazFJdDkyOWRURXV6dnIzcjFXYWtnS2J0dFVrbkNOdUF2QU9yaElrTEFxdF9uTUFGWi1ycDlWTG9Lc19NakVmWjItS3k3TzJ5RzFWbUdnYlhXckt6bTVwdUUwbXRzN2M2aUpqX0Ftem8tWFJLWVU?oc=5"
     },
     {
       "date": "2026-03-04",
