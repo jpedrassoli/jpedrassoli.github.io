@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T06:51:55+00:00",
+  "updated": "2026-12-06T17:50:38+00:00",
   "source": "OpenAlex/ORCID 0000-0001-9762-102X",
   "items": [
     {
@@ -27,7 +27,7 @@
         "Marc Paganini",
         "Dana R. Thomson",
         "Dennis Mwaniki",
-        "Juan  Pablo Ospina"
+        "Juan P. Ospina"
       ],
       "venue": "Remote Sensing of Environment",
       "doi": "https://doi.org/10.1016/j.rse.2026.115272",
@@ -56,7 +56,7 @@
       "year": 2026,
       "title": "Landslide susceptibility assessment using GIS and the infinite slope model in Salvador, Brazil",
       "authors": [
-        "Luciana Silva",
+        "Luciana das Dores de Jesus da Silva",
         "Lisdelys González‐Rodríguez",
         "Priscila Barreto",
         "Júlio César Pedrassoli",
