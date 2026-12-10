@@ -1,5 +1,5 @@
 window.__NEWS = {
-  "updated": "2026-12-07T22:48:55+00:00",
+  "updated": "2026-12-10T00:02:10+00:00",
   "items": [
     {
       "date": "2026-11-04",
@@ -69,15 +69,15 @@ window.__NEWS = {
     },
     {
       "date": "2026-03-05",
-      "title": "Brazil: area occupied by favelas grows 2.75 times in 40 years",
-      "source": "Plataforma Media",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc0gzelpZSzVaUEpsVHNjZE41ZjJSZnFkUC1VRUpUa1kzelFfcmhMUEFxSHVnZDZpOGYzODFLNDBObG5TbTZPVmR6SV9Wd1FuczJFTm80RkFINTZoRVhMWGhTcHlOWXdVN3ZXazhvNGxNSThEUTJ5UVNMbEl0N1dOZzFtZm13dWlHX0xMOUE3SzN5ekdlVk5wX1FRNXFLYm52S2xfdmZPaHUtZlU?oc=5"
-    },
-    {
-      "date": "2026-03-05",
       "title": "Brazil: Area Occupied By Favelas Almost Tripled In 40 Years",
       "source": "Eurasia Review",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQazUwakxlUEVyVTdNeXZpaDFKT2NQZ3V0UnJ4UUluSFEwbS0wVFhKVVNNdXNCN094c01RTjlZRDhaQmNaWEhVWXdmZlE5SzFMalhMbm90RHlneE10YVZsX3BiOFJVaHNYT3VPc19naW9tc0JjRUF2T1FqVFM4N2ZDQzR3dzZHNWNyNVpxak83RDV4S0xGbFVSVC1Qb01ZMUU?oc=5"
+    },
+    {
+      "date": "2026-03-05",
+      "title": "Brazil: area occupied by favelas grows 2.75 times in 40 years",
+      "source": "Plataforma Media",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc0gzelpZSzVaUEpsVHNjZE41ZjJSZnFkUC1VRUpUa1kzelFfcmhMUEFxSHVnZDZpOGYzODFLNDBObG5TbTZPVmR6SV9Wd1FuczJFTm80RkFINTZoRVhMWGhTcHlOWXdVN3ZXazhvNGxNSThEUTJ5UVNMbEl0N1dOZzFtZm13dWlHX0xMOUE3SzN5ekdlVk5wX1FRNXFLYm52S2xfdmZPaHUtZlU?oc=5"
     },
     {
       "date": "2026-03-05",
