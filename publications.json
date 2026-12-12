@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T17:50:38+00:00",
+  "updated": "2026-12-12T02:25:56+00:00",
   "source": "OpenAlex/ORCID 0000-0001-9762-102X",
   "items": [
     {
@@ -388,6 +388,38 @@
       "doi": "https://doi.org/10.37885/230713635",
       "url": "https://doi.org/10.37885/230713635",
       "type": "book-chapter",
+      "oa": true
+    },
+    {
+      "year": 2023,
+      "title": "Plataforma de Monitoramento de Áreas Verdes Urbanas - UrbVerde: desafios metodológicos e potencialidades para a consolidação de um ambiente colaborativo no âmbito da rede Cyted RUN",
+      "authors": [
+        "Marcel Fantin",
+        "Júlio César Pedrassoli",
+        "Manoel Rodrigues Alves",
+        "Rúbia Gomes Morato",
+        "Fernando Shinjí Kawakubo",
+        "Marcos Roberto Martines",
+        "Marcelo Montaño",
+        "Joice Genaro Gomes",
+        "Daniel José de Andrade",
+        "Edimilson Rodrigues dos Santos",
+        "Eduardo Felix Justiniano",
+        "Nagayamma Aragão",
+        "Augusto Cesar Oyama",
+        "Gustavo Paixão Menezes",
+        "Thiago Vital do Carmo",
+        "Vitor Antonio de Almeida Lacerda",
+        "Natália Maria Canhete",
+        "Ana Carolina Gomes Pereira",
+        "Leonardo Meneghetti Sani",
+        "Leonardo Fernandes Cesar",
+        "Breno Malheiros de Melo"
+      ],
+      "venue": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+      "doi": "https://doi.org/10.60543/ecati/y64c-ce61",
+      "url": "https://doi.org/10.60543/ecati/y64c-ce61",
+      "type": "book",
       "oa": true
     },
     {

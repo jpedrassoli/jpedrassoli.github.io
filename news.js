@@ -1,5 +1,5 @@
 window.__NEWS = {
-  "updated": "2026-12-11T02:34:07+00:00",
+  "updated": "2026-12-12T02:25:56+00:00",
   "items": [
     {
       "date": "2026-11-04",
@@ -15,15 +15,15 @@ window.__NEWS = {
     },
     {
       "date": "2026-11-04",
-      "title": "Favelas de MS: área urbanizada cresce 272% e verde cai 77%",
-      "source": "Campo Grande News",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdlhocFhBTFo2amxWaXoyN3NzWWZBcVI5Vmh3MHlGNnNnaFd3SlFNallTclZ4TzFKbVVxclNUVW14elhydFZxWW4wSmMweDZmWjhiSE5DNkNEZ0loQ2M0SlU0LXQ4UGc3VmZNeGJKUGR6UTJCWU5XREhRaWp5dXRhczU3U0M2bjdKVkM2V2ZDeU5BSmllOG91cDJwUGhlQUpkWV8yX3l6Z3k1TkZZRTVERDI2d1FBdnRIb3BYcGt0NnlkczRzTk800gHHAUFVX3lxTE8yOUVfUzQ3OTEyOEtKcndZR1ZUVE1iUjhNTTRVQTBaZzB0Z1BiVE9KYWhnQl92VnlWMGlFV1hmUFlNQWxZZEN5Tkp0UTlWWDdJbVBjSTNaS0hiaVRvaEJRSWpwVTBVdEc2aVF4SlFELTRLa29adWdUSkNfZU9FcVJuLTI3eTBUTUNXZjQyZzdUZGwtREFQZHlPYjNGQW1ZcFI4eEpaUmFqUFBWUVlnQUMxcHRxcUhTOUZ0NndwUG15OHhRX0N0TWM?oc=5"
-    },
-    {
-      "date": "2026-11-04",
       "title": "Urbanização em favelas quase triplicou e vegetação diminuiu em 40 anos, aponta MapBiomas",
       "source": "18horas.com.br",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdi1HRmJ2eFdTTU1QblkxaWNyTVQ5a0g2enRVdFZRZUdZMl9OWmNubFBlWldnREFpdWlQTkdERHBGOVpnQ1RuSjNjN3hNbFU2QUVqX3V3NEZuRlhpT0NrRjE0cHhES2d1QURsQngxOGVGUFZENXJWV0RnUFRTb3ExaHljZktiSkxBeF94c0JSQjJSQjJ4RU92MzQ0c3JfUkx1WS1rZmVLdVNCV0RsMXZ2OU9Oc2pBSjhPTUE?oc=5"
+    },
+    {
+      "date": "2026-11-04",
+      "title": "Favelas de MS: área urbanizada cresce 272% e verde cai 77%",
+      "source": "Campo Grande News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdlhocFhBTFo2amxWaXoyN3NzWWZBcVI5Vmh3MHlGNnNnaFd3SlFNallTclZ4TzFKbVVxclNUVW14elhydFZxWW4wSmMweDZmWjhiSE5DNkNEZ0loQ2M0SlU0LXQ4UGc3VmZNeGJKUGR6UTJCWU5XREhRaWp5dXRhczU3U0M2bjdKVkM2V2ZDeU5BSmllOG91cDJwUGhlQUpkWV8yX3l6Z3k1TkZZRTVERDI2d1FBdnRIb3BYcGt0NnlkczRzTk800gHHAUFVX3lxTE8yOUVfUzQ3OTEyOEtKcndZR1ZUVE1iUjhNTTRVQTBaZzB0Z1BiVE9KYWhnQl92VnlWMGlFV1hmUFlNQWxZZEN5Tkp0UTlWWDdJbVBjSTNaS0hiaVRvaEJRSWpwVTBVdEc2aVF4SlFELTRLa29adWdUSkNfZU9FcVJuLTI3eTBUTUNXZjQyZzdUZGwtREFQZHlPYjNGQW1ZcFI4eEpaUmFqUFBWUVlnQUMxcHRxcUhTOUZ0NndwUG15OHhRX0N0TWM?oc=5"
     },
     {
       "date": "2026-11-04",
