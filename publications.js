@@ -1,5 +1,5 @@
 window.__PUBS = {
-  "updated": "2026-12-12T02:25:56+00:00",
+  "updated": "2026-12-13T01:07:53+00:00",
   "source": "OpenAlex/ORCID 0000-0001-9762-102X",
   "items": [
     {
@@ -122,6 +122,20 @@ window.__PUBS = {
     },
     {
       "year": 2025,
+      "title": "Increasing food insecurity vulnerability in urban slums contrasts with regional improvements across the São Paulo Metropolitan Region, Brazil",
+      "authors": [
+        "Joice Genaro Gomes",
+        "Sílvia Helena Galvão de Miranda",
+        "Júlio César Pedrassoli"
+      ],
+      "venue": "Discover Sustainability",
+      "doi": "https://doi.org/10.1007/s43621-025-02296-1",
+      "url": "https://doi.org/10.1007/s43621-025-02296-1",
+      "type": "article",
+      "oa": true
+    },
+    {
+      "year": 2025,
       "title": "Innovative Data Solutions for Inclusive Cities: The IDEAtlas User Portal",
       "authors": [
         "Bedru Tareke",
@@ -150,20 +164,6 @@ window.__PUBS = {
       "venue": "The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences",
       "doi": "https://doi.org/10.5194/isprs-archives-xlviii-m-7-2025-237-2025",
       "url": "https://doi.org/10.5194/isprs-archives-xlviii-m-7-2025-237-2025",
-      "type": "article",
-      "oa": true
-    },
-    {
-      "year": 2025,
-      "title": "Increasing food insecurity vulnerability in urban slums contrasts with regional improvements across the São Paulo Metropolitan Region, Brazil",
-      "authors": [
-        "Joice Genaro Gomes",
-        "Sílvia Helena Galvão de Miranda",
-        "Júlio César Pedrassoli"
-      ],
-      "venue": "Discover Sustainability",
-      "doi": "https://doi.org/10.1007/s43621-025-02296-1",
-      "url": "https://doi.org/10.1007/s43621-025-02296-1",
       "type": "article",
       "oa": true
     },
@@ -208,7 +208,7 @@ window.__PUBS = {
         "Marina Pannunzio Ribeiro",
         "Rúbia Gomes Morato"
       ],
-      "venue": "Aracê.",
+      "venue": "Aracê",
       "doi": "https://doi.org/10.56238/arev7n7-336",
       "url": "https://doi.org/10.56238/arev7n7-336",
       "type": "article",
@@ -544,6 +544,19 @@ window.__PUBS = {
     },
     {
       "year": 2021,
+      "title": "Survey of Slum Housing Characteristics Using Drones: An Experiment in the Alto das Pombas Community, Salvador de Bahia/Brazil",
+      "authors": [
+        "Joice Genaro Gomes",
+        "Júlio César Pedrassoli"
+      ],
+      "venue": "Quaestiones Geographicae",
+      "doi": "https://doi.org/10.2478/quageo-2021-0031",
+      "url": "https://doi.org/10.2478/quageo-2021-0031",
+      "type": "article",
+      "oa": true
+    },
+    {
+      "year": 2021,
       "title": "Estratégias de Produção da Cidade no Contexto da Neoliberalização: Salvador como Exemplo",
       "authors": [
         "Elisabete Santos",
@@ -554,19 +567,6 @@ window.__PUBS = {
       "venue": "Organizações & Sociedade",
       "doi": "https://doi.org/10.1590/1984-92302021v28n9807pt",
       "url": "https://doi.org/10.1590/1984-92302021v28n9807pt",
-      "type": "article",
-      "oa": true
-    },
-    {
-      "year": 2021,
-      "title": "Survey of Slum Housing Characteristics Using Drones: An Experiment in the Alto das Pombas Community, Salvador de Bahia/Brazil",
-      "authors": [
-        "Joice Genaro Gomes",
-        "Júlio César Pedrassoli"
-      ],
-      "venue": "Quaestiones Geographicae",
-      "doi": "https://doi.org/10.2478/quageo-2021-0031",
-      "url": "https://doi.org/10.2478/quageo-2021-0031",
       "type": "article",
       "oa": true
     },
