@@ -1,17 +1,35 @@
 {
-  "updated": "2026-12-16T04:17:40+00:00",
+  "updated": "2026-12-16T19:25:58+00:00",
   "items": [
     {
+      "date": "2026-11-06",
+      "title": "Quais são as quatro cidades do Rio na lista de maior risco de deslizamentos",
+      "source": "VEJA RIO",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdmNFbzlaQU9jcnRkS05ubWdkVllicXA4WnEzdVh0NG0xemw4SXdKSW8zbmRTYThqb1RlN1h3WlAzMHpxZDlfWXhCS1NjMXFGWUQ0TlBhVjBDM0N5Y2tjLWxoS3lEcFEwVTl4bExfZ185a3JLMWlXOGVZZGFqTnVjN2J0YzEybjM0ZDItZFU2MUhUUDhP?oc=5"
+    },
+    {
       "date": "2026-11-04",
-      "title": "Em 40 anos, urbanização de favelas cresce e vegetação cai 34%",
+      "title": "Urbanização em favelas quase triplicou e vegetação diminuiu em 40 anos",
       "source": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZlU0WnNkNlZzZmg3SlZjclFXM0F1b3hYVVRiZEJjUUlWc1dYc1RSMFJ4bGtMczctZ0Q5MkszbHFVSjB2bWFsZFFfc2tJWHVJdHpZQTdoaDVuSVpSNmloRVRZTHMtLVJXVEE1VldyaU9EaVlkZjdhQnEzS3hBSUVCTWMzaHV6cUhzTllMdVhXZmtJVGVhN2RJUzBGQTBHcWRlSFFEMUJ1TkZERTR0LUVicVFxQVNjZS1WZ2RtTzRSWENVSXZ3cWhRbFYxdkZzWUU?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYUxkWWp3ZU56Yy1lS0tIWFJzRXZNa1RhOXNmeHBzWC1Pam43YkZIZjRlaXFqT01welhYSzdxUEF2NGotNzVSSGVXMFE3OTY5akUtMzdpTEdoYlQxRUhMc3BSbGZqZWg1NHFhQ2RNNkNBeENXT0x1U1lDeUctNV9OdmFwd21Ga3F0TWluTGZRb2dVb0tVYkVWSXFrd1AydllOcVVmd2l1aVdZa3FsM1FFSmNpWlZiQmNmMHUyZ3RXNUFuMkVUdTN0VnpzY0J3QQ?oc=5"
+    },
+    {
+      "date": "2026-11-04",
+      "title": "Urbanização em favelas dobra na região, enquanto vegetação perde 841 hectares",
+      "source": "Diário do Grande ABC",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeW5CUFYwbDBNOGVOT2lyR3lKTHNBdDdlYnBCblByVDg4RWlFdGtOMVo5dWw5YTlETDJYbnVsRjJReFFoRVNCaEJvMk1UbHJlZUFUTXk5QVdvOUJXRHl2SkVIa2haMHlCem1RU0pxREc3THdoU2YwUnVJRmQ2OWQzbEdLQzdRdjZCakwyN0ZqclB3S3h2ekdrLUdNekdBNmhDV25BeVNPRkJYWVVKZzVmZ3BaTlVWM2tR?oc=5"
     },
     {
       "date": "2026-11-04",
       "title": "Friburgo é a 3ª cidade do Brasil com maior risco de deslizamentos de encostas",
       "source": "Nova Friburgo em Foco",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0o0Z2FGNUN0V3M0eThDdnZCektMZ2M0eGMwUHEtUy1XMWd6Z0lvLWs1djI1N3M0QjZsbmt0OU93WjEzcVFqeXplYnRRZHRNYnhaMzlMY3l4dDJxNDB2WTJxMEpMa3lsT2dnUEt5Y2oyZmpCZzluYTl6RURqR0x1MnV6UHZVNmRjOFJkRlRnbU1qVnZzUF96MHhrZ0dEcXRkSC05dWhYOWpaemN5UEZIWEJB?oc=5"
+    },
+    {
+      "date": "2026-11-04",
+      "title": "Em 40 anos, urbanização de favelas cresce e vegetação cai 34%",
+      "source": "Agência Brasil",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZlU0WnNkNlZzZmg3SlZjclFXM0F1b3hYVVRiZEJjUUlWc1dYc1RSMFJ4bGtMczctZ0Q5MkszbHFVSjB2bWFsZFFfc2tJWHVJdHpZQTdoaDVuSVpSNmloRVRZTHMtLVJXVEE1VldyaU9EaVlkZjdhQnEzS3hBSUVCTWMzaHV6cUhzTllMdVhXZmtJVGVhN2RJUzBGQTBHcWRlSFFEMUJ1TkZERTR0LUVicVFxQVNjZS1WZ2RtTzRSWENVSXZ3cWhRbFYxdkZzWUU?oc=5"
     },
     {
       "date": "2026-11-04",
@@ -30,18 +48,6 @@
       "title": "Área urbanizada em favelas cresceu mais de 150% em 40 anos, aponta MapBiomas",
       "source": "Hoje Diário",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbmtYUzFlWDFPSE5qSTFOTmh2ZUlEZVRwQ0ZWNEhlOGVDcEw4cHV1MExiRTRoV2hqWHkzYlZvSDhqSGowa0lFQXNyR3hjT2p6czRqeWxZU0RtNEZBSFplanZJUWNvaHR2eGM0WmFIRi1kbjUwX0g5QnVNd3hxdFZBcGF1dTNHZnB5MFRlc2dDelF0TUpaWTRYVDZ2ZmxjN1A1V3NwYUFTbnUyR1EyZnc?oc=5"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "Urbanização em favelas quase triplicou e vegetação diminuiu em 40 anos",
-      "source": "Agência Brasil",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYUxkWWp3ZU56Yy1lS0tIWFJzRXZNa1RhOXNmeHBzWC1Pam43YkZIZjRlaXFqT01welhYSzdxUEF2NGotNzVSSGVXMFE3OTY5akUtMzdpTEdoYlQxRUhMc3BSbGZqZWg1NHFhQ2RNNkNBeENXT0x1U1lDeUctNV9OdmFwd21Ga3F0TWluTGZRb2dVb0tVYkVWSXFrd1AydllOcVVmd2l1aVdZa3FsM1FFSmNpWlZiQmNmMHUyZ3RXNUFuMkVUdTN0VnpzY0J3QQ?oc=5"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "Urbanização em favelas dobra na região, enquanto vegetação perde 841 hectares",
-      "source": "Diário do Grande ABC",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeW5CUFYwbDBNOGVOT2lyR3lKTHNBdDdlYnBCblByVDg4RWlFdGtOMVo5dWw5YTlETDJYbnVsRjJReFFoRVNCaEJvMk1UbHJlZUFUTXk5QVdvOUJXRHl2SkVIa2haMHlCem1RU0pxREc3THdoU2YwUnVJRmQ2OWQzbEdLQzdRdjZCakwyN0ZqclB3S3h2ekdrLUdNekdBNmhDV25BeVNPRkJYWVVKZzVmZ3BaTlVWM2tR?oc=5"
     },
     {
       "date": "2026-11-04",
