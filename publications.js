@@ -1,5 +1,5 @@
 window.__PUBS = {
-  "updated": "2026-12-14T00:50:54+00:00",
+  "updated": "2026-12-17T15:47:01+00:00",
   "source": "OpenAlex/ORCID 0000-0001-9762-102X",
   "items": [
     {
@@ -241,7 +241,7 @@ window.__PUBS = {
         "Júlio César Pedrassoli",
         "Rogério Hartung Toppa"
       ],
-      "venue": "Estudos Geográficos Revista Eletrônica de Geografia",
+      "venue": "Estudos Geográficos: Revista Eletrônica de Geografia",
       "doi": "",
       "url": "https://www.periodicos.rc.biblioteca.unesp.br/index.php/estgeo/article/view/19390",
       "type": "article",
