@@ -1,5 +1,5 @@
 window.__PUBS = {
-  "updated": "2026-12-17T15:47:01+00:00",
+  "updated": "2026-12-18T15:44:09+00:00",
   "source": "OpenAlex/ORCID 0000-0001-9762-102X",
   "items": [
     {
@@ -295,7 +295,7 @@ window.__PUBS = {
       "title": "Extension and variability of impervious surface area revealed by nighttime light imagery",
       "authors": [
         "Fernando Shinjí Kawakubo",
-        "Guilherme Mataveli",
+        "Guilherme Augusto Verola Mataveli",
         "Eduardo Felix Justiniano",
         "João Vitor Roque Guerrero",
         "Breno Malheiros de Melo",
@@ -544,7 +544,7 @@ window.__PUBS = {
         "Elisabete Santos",
         "Patrícia Campos Borja",
         "Júlio César Pedrassoli",
-        "Alei Santos"
+        "Alei Fernandes Santos"
       ],
       "venue": "Organizações & Sociedade",
       "doi": "https://doi.org/10.1590/1984-92302021v28n9807pt",
@@ -559,7 +559,7 @@ window.__PUBS = {
         "Elisabete Santos",
         "Patrícia Campos Borja",
         "Júlio César Pedrassoli",
-        "Alei Santos"
+        "Alei Fernandes Santos"
       ],
       "venue": "Organizações & Sociedade",
       "doi": "https://doi.org/10.1590/1984-92302021v28n9807en",
