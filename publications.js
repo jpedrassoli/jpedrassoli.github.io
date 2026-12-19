@@ -1,5 +1,5 @@
 window.__PUBS = {
-  "updated": "2026-12-18T15:44:09+00:00",
+  "updated": "2026-12-19T14:57:50+00:00",
   "source": "OpenAlex/ORCID 0000-0001-9762-102X",
   "items": [
     {
@@ -329,22 +329,6 @@ window.__PUBS = {
     },
     {
       "year": 2023,
-      "title": "Potentialities and challenges of land regularization in favelas and informal settlements: Exploring the use of unmanned aerial vehicles (UAVS)",
-      "authors": [
-        "Marcel Fantin",
-        "Júlio César Pedrassoli",
-        "William Nelli Zaratine",
-        "Ivan Langone Francioni Coelho",
-        "Breno Malheiros de Melo"
-      ],
-      "venue": "Seven Editora eBooks",
-      "doi": "https://doi.org/10.56238/connexpemultidisdevolpfut-028",
-      "url": "https://doi.org/10.56238/connexpemultidisdevolpfut-028",
-      "type": "book-chapter",
-      "oa": true
-    },
-    {
-      "year": 2023,
       "title": "Risco dos bairros de Salvador ao espalhamento da COVID-19 decorrente da circulação de pessoas e condições socioeconômicas",
       "authors": [
         "Patrícia Lustosa Brito",
@@ -359,6 +343,22 @@ window.__PUBS = {
       "doi": "https://doi.org/10.3895/rbgeo.v11n2.16221",
       "url": "https://doi.org/10.3895/rbgeo.v11n2.16221",
       "type": "article",
+      "oa": true
+    },
+    {
+      "year": 2023,
+      "title": "Potentialities and challenges of land regularization in favelas and informal settlements: Exploring the use of unmanned aerial vehicles (UAVS)",
+      "authors": [
+        "Marcel Fantin",
+        "Júlio César Pedrassoli",
+        "William Nelli Zaratine",
+        "Ivan Langone Francioni Coelho",
+        "Breno Malheiros de Melo"
+      ],
+      "venue": "Seven Editora eBooks",
+      "doi": "https://doi.org/10.56238/connexpemultidisdevolpfut-028",
+      "url": "https://doi.org/10.56238/connexpemultidisdevolpfut-028",
+      "type": "book-chapter",
       "oa": true
     },
     {
@@ -539,21 +539,6 @@ window.__PUBS = {
     },
     {
       "year": 2021,
-      "title": "Estratégias de Produção da Cidade no Contexto da Neoliberalização: Salvador como Exemplo",
-      "authors": [
-        "Elisabete Santos",
-        "Patrícia Campos Borja",
-        "Júlio César Pedrassoli",
-        "Alei Fernandes Santos"
-      ],
-      "venue": "Organizações & Sociedade",
-      "doi": "https://doi.org/10.1590/1984-92302021v28n9807pt",
-      "url": "https://doi.org/10.1590/1984-92302021v28n9807pt",
-      "type": "article",
-      "oa": true
-    },
-    {
-      "year": 2021,
       "title": "City Production Strategies in the Neoliberalization Context - Salvador as Example",
       "authors": [
         "Elisabete Santos",
@@ -569,18 +554,16 @@ window.__PUBS = {
     },
     {
       "year": 2021,
-      "title": "PLATAFORMA DE MONITORAMENTO E SUPORTE À DECISÃO PARA O PLANEJAMENTO TERRITORIAL DO CIRCUITO DAS ÁGUAS PAULISTA",
+      "title": "Estratégias de Produção da Cidade no Contexto da Neoliberalização: Salvador como Exemplo",
       "authors": [
-        "Juliana Campos Degenario Ribeiro",
-        "Breno Malheiros de Melo",
-        "Marcel Fantin",
-        "Jeferson Cristiano Tavares",
+        "Elisabete Santos",
+        "Patrícia Campos Borja",
         "Júlio César Pedrassoli",
-        "Marcos Roberto Martines"
+        "Alei Fernandes Santos"
       ],
-      "venue": "Engenharia Urbana em Debate",
-      "doi": "https://doi.org/10.59550/engurbdebate.v2i1.13",
-      "url": "https://doi.org/10.59550/engurbdebate.v2i1.13",
+      "venue": "Organizações & Sociedade",
+      "doi": "https://doi.org/10.1590/1984-92302021v28n9807pt",
+      "url": "https://doi.org/10.1590/1984-92302021v28n9807pt",
       "type": "article",
       "oa": true
     },
@@ -599,6 +582,23 @@ window.__PUBS = {
       "venue": "Encontro Latino-americano e Europeu sobre Edificações e Comunidades Sustentáveis (euroELECS)",
       "doi": "",
       "url": "https://eventos.antac.org.br/euroelecs/article/view/2559",
+      "type": "article",
+      "oa": true
+    },
+    {
+      "year": 2021,
+      "title": "PLATAFORMA DE MONITORAMENTO E SUPORTE À DECISÃO PARA O PLANEJAMENTO TERRITORIAL DO CIRCUITO DAS ÁGUAS PAULISTA",
+      "authors": [
+        "Juliana Campos Degenario Ribeiro",
+        "Breno Malheiros de Melo",
+        "Marcel Fantin",
+        "Jeferson Cristiano Tavares",
+        "Júlio César Pedrassoli",
+        "Marcos Roberto Martines"
+      ],
+      "venue": "Engenharia Urbana em Debate",
+      "doi": "https://doi.org/10.59550/engurbdebate.v2i1.13",
+      "url": "https://doi.org/10.59550/engurbdebate.v2i1.13",
       "type": "article",
       "oa": true
     },
