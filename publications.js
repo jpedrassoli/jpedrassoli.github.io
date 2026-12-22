@@ -1,5 +1,5 @@
 window.__PUBS = {
-  "updated": "2026-12-21T18:54:14+00:00",
+  "updated": "2026-12-22T16:42:38+00:00",
   "source": "OpenAlex/ORCID 0000-0001-9762-102X",
   "items": [
     {
@@ -336,7 +336,7 @@ window.__PUBS = {
         "Vivian de Oliveira Fernandes",
         "Marcella Sgura Viana",
         "Júlio César Pedrassoli",
-        "Juan Moreno Delgado",
+        "Juan Pedro Moreno Delgado",
         "Juan Moreno Delgado"
       ],
       "venue": "Revista Brasileira de Geomática",
