@@ -1,11 +1,17 @@
 window.__NEWS = {
-  "updated": "2026-12-21T18:54:14+00:00",
+  "updated": "2026-12-23T16:34:56+00:00",
   "items": [
     {
       "date": "2026-11-06",
       "title": "Quais são as quatro cidades do Rio na lista de maior risco de deslizamentos",
       "source": "VEJA RIO",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdmNFbzlaQU9jcnRkS05ubWdkVllicXA4WnEzdVh0NG0xemw4SXdKSW8zbmRTYThqb1RlN1h3WlAzMHpxZDlfWXhCS1NjMXFGWUQ0TlBhVjBDM0N5Y2tjLWxoS3lEcFEwVTl4bExfZ185a3JLMWlXOGVZZGFqTnVjN2J0YzEybjM0ZDItZFU2MUhUUDhP?oc=5"
+    },
+    {
+      "date": "2026-11-04",
+      "title": "Favelas de MS: área urbanizada cresce 272% e verde cai 77%",
+      "source": "Campo Grande News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdlhocFhBTFo2amxWaXoyN3NzWWZBcVI5Vmh3MHlGNnNnaFd3SlFNallTclZ4TzFKbVVxclNUVW14elhydFZxWW4wSmMweDZmWjhiSE5DNkNEZ0loQ2M0SlU0LXQ4UGc3VmZNeGJKUGR6UTJCWU5XREhRaWp5dXRhczU3U0M2bjdKVkM2V2ZDeU5BSmllOG91cDJwUGhlQUpkWV8yX3l6Z3k1TkZZRTVERDI2d1FBdnRIb3BYcGt0NnlkczRzTk800gHHAUFVX3lxTE8yOUVfUzQ3OTEyOEtKcndZR1ZUVE1iUjhNTTRVQTBaZzB0Z1BiVE9KYWhnQl92VnlWMGlFV1hmUFlNQWxZZEN5Tkp0UTlWWDdJbVBjSTNaS0hiaVRvaEJRSWpwVTBVdEc2aVF4SlFELTRLa29adWdUSkNfZU9FcVJuLTI3eTBUTUNXZjQyZzdUZGwtREFQZHlPYjNGQW1ZcFI4eEpaUmFqUFBWUVlnQUMxcHRxcUhTOUZ0NndwUG15OHhRX0N0TWM?oc=5"
     },
     {
       "date": "2026-11-04",
@@ -30,12 +36,6 @@ window.__NEWS = {
       "title": "Em 40 anos, urbanização de favelas cresce e vegetação cai 34%",
       "source": "Agência Brasil",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZlU0WnNkNlZzZmg3SlZjclFXM0F1b3hYVVRiZEJjUUlWc1dYc1RSMFJ4bGtMczctZ0Q5MkszbHFVSjB2bWFsZFFfc2tJWHVJdHpZQTdoaDVuSVpSNmloRVRZTHMtLVJXVEE1VldyaU9EaVlkZjdhQnEzS3hBSUVCTWMzaHV6cUhzTllMdVhXZmtJVGVhN2RJUzBGQTBHcWRlSFFEMUJ1TkZERTR0LUVicVFxQVNjZS1WZ2RtTzRSWENVSXZ3cWhRbFYxdkZzWUU?oc=5"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "Favelas de MS: área urbanizada cresce 272% e verde cai 77%",
-      "source": "Campo Grande News",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdlhocFhBTFo2amxWaXoyN3NzWWZBcVI5Vmh3MHlGNnNnaFd3SlFNallTclZ4TzFKbVVxclNUVW14elhydFZxWW4wSmMweDZmWjhiSE5DNkNEZ0loQ2M0SlU0LXQ4UGc3VmZNeGJKUGR6UTJCWU5XREhRaWp5dXRhczU3U0M2bjdKVkM2V2ZDeU5BSmllOG91cDJwUGhlQUpkWV8yX3l6Z3k1TkZZRTVERDI2d1FBdnRIb3BYcGt0NnlkczRzTk800gHHAUFVX3lxTE8yOUVfUzQ3OTEyOEtKcndZR1ZUVE1iUjhNTTRVQTBaZzB0Z1BiVE9KYWhnQl92VnlWMGlFV1hmUFlNQWxZZEN5Tkp0UTlWWDdJbVBjSTNaS0hiaVRvaEJRSWpwVTBVdEc2aVF4SlFELTRLa29adWdUSkNfZU9FcVJuLTI3eTBUTUNXZjQyZzdUZGwtREFQZHlPYjNGQW1ZcFI4eEpaUmFqUFBWUVlnQUMxcHRxcUhTOUZ0NndwUG15OHhRX0N0TWM?oc=5"
     },
     {
       "date": "2026-11-04",
