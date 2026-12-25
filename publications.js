@@ -1,5 +1,5 @@
 window.__PUBS = {
-  "updated": "2026-12-24T16:26:50+00:00",
+  "updated": "2026-12-25T16:32:11+00:00",
   "source": "OpenAlex/ORCID 0000-0001-9762-102X",
   "items": [
     {
@@ -169,6 +169,25 @@ window.__PUBS = {
     },
     {
       "year": 2025,
+      "title": "ALAGAMENTOS E INUNDAÇÕES URBANAS E MUDANÇAS CLIMÁTICAS: DESENVOLVIMENTO DE UM MODELO DE PREVISÃO POTENCIAL PARA CIDADES BRASILEIRAS",
+      "authors": [
+        "Marcos Roberto Martines",
+        "Fernando Shinjí Kawakubo",
+        "Rogério Hartung Toppa",
+        "Júlio César Pedrassoli",
+        "Eduardo Felix Justiniano",
+        "Marcel Fantin",
+        "Marina Pannunzio Ribeiro",
+        "Rúbia Gomes Morato"
+      ],
+      "venue": "Aracê",
+      "doi": "https://doi.org/10.56238/arev7n7-336",
+      "url": "https://doi.org/10.56238/arev7n7-336",
+      "type": "article",
+      "oa": true
+    },
+    {
+      "year": 2025,
       "title": "Towards a Spatial Measure of SDG 11.1.1: Open Data for Urban Deprivation Mapping",
       "authors": [
         "Sai Ganesh Veeravalli",
@@ -193,25 +212,6 @@ window.__PUBS = {
       "doi": "https://doi.org/10.1109/jurse60372.2025.11076033",
       "url": "https://doi.org/10.1109/jurse60372.2025.11076033",
       "type": "conference-paper",
-      "oa": true
-    },
-    {
-      "year": 2025,
-      "title": "ALAGAMENTOS E INUNDAÇÕES URBANAS E MUDANÇAS CLIMÁTICAS: DESENVOLVIMENTO DE UM MODELO DE PREVISÃO POTENCIAL PARA CIDADES BRASILEIRAS",
-      "authors": [
-        "Marcos Roberto Martines",
-        "Fernando Shinjí Kawakubo",
-        "Rogério Hartung Toppa",
-        "Júlio César Pedrassoli",
-        "Eduardo Felix Justiniano",
-        "Marcel Fantin",
-        "Marina Pannunzio Ribeiro",
-        "Rúbia Gomes Morato"
-      ],
-      "venue": "Aracê",
-      "doi": "https://doi.org/10.56238/arev7n7-336",
-      "url": "https://doi.org/10.56238/arev7n7-336",
-      "type": "article",
       "oa": true
     },
     {
